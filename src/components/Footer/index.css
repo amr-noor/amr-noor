@@ -1,0 +1,14 @@
+footer {
+    & div {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-around;
+        align-items: center;
+        gap: var(--space);
+        margin-bottom: var(--space);
+    }
+
+    & p {
+        text-align: center;
+    }
+}
